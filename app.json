@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "extra": {
+      "eas": {
+        "projectId": "f9283df2-325d-44b4-ac0e-fb88e33b996b"
+      }
+    },
+    "android": {
+      "package": "com.alisondev01.treinodotreino"
+    }
+  }
+}
